@@ -9,7 +9,7 @@ import data
 
 
 class TestRegistration:
-    def test_successful_login(self, driver):
+    def test_successful_registration(self, driver):
         driver.get(data.URL)
         driver.find_element(*Locators.LOGIN_BUTTON).click()
         driver.find_element(*Locators.NO_ACCOUNT_BUTTON).click()
